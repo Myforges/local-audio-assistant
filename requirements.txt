@@ -1,0 +1,25 @@
+# Python Backend Dependencies for Local Audio Assistant
+# RTX 5090 (Blackwell) requires PyTorch with CUDA 13.0
+
+# =============================================================
+# IMPORTANT: Install PyTorch first with CUDA 13.0 support:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+# =============================================================
+
+# Core Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.9
+
+# LLM Engine
+transformers==4.38.2
+accelerate==1.1.0
+
+# TTS Engine (F5-TTS for NumPy 2.0 compatibility + Chinese support)
+f5-tts>=1.1.15
+soundfile
+
+# Utilities
+pydantic==2.9.0
+pydantic-settings==2.5.0
+aiofiles==24.1.0
